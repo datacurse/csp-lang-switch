@@ -10,7 +10,10 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
+# The Windows embeddable runtime uses a ._pth file, so it does not
+# automatically add the executing script's directory to sys.path.
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import csp5
 import repack
 from profile_fix_520 import check_closed, ask
