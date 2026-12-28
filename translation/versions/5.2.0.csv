@@ -1,0 +1,1141 @@
+﻿guid,source,target
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register material set,Зарегистрировать набор материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit material set,Редактировать набор материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material set name,Название набора материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material set thumbnail,Миниатюра набора материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The name cannot consist only of spaces.,Название не может состоять только из пробелов.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The current image will be discarded. Continue?,Текущее изображение будет удалено. Продолжить?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,A material set with this name already exists. Do you want to use the same name?,Набор материалов с таким названием уже существует. Использовать то же название?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Apply pose sequence to animation folder,Применить последовательность поз к папке анимации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Start pose No.,Номер начальной позы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,End pose No.,Номер конечной позы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Frames per pose,Кадров на позу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Pose interval,Интервал между позами
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Auto extend last frame,Автоматически продлить последний кадр
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Rasterizing pose data... (%d/%d),Растеризация данных поз... (%d/%d)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Could not apply the pose sequence.
+If you are using a cel template, make sure it contains an editable, visible raster layer.","Не удалось применить последовательность поз.
+При использовании шаблона анимационного кадра убедитесь, что он содержит видимый редактируемый растровый слой."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Other,Прочее
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add to palette,Добавить на палитру
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add group from default,Добавить группу из набора по умолчанию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Camera,Камера
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Template,Шаблон
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Hold at the end of a stroke to correct shapes,Удерживать перо в конце штриха для коррекции фигур
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Correct current stroke,Исправить текущий штрих
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit shape,Редактировать фигуру
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to straight line,Преобразовать в прямую линию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to single curve,Преобразовать в одиночную кривую
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to multiple curve,Преобразовать в составную кривую
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to polyline,Преобразовать в ломаную линию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to ellipse,Преобразовать в эллипс
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to circle,Преобразовать в круг
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to triangle,Преобразовать в треугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to equilateral triangle,Преобразовать в равносторонний треугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to quadrilateral,Преобразовать в четырёхугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to rectangle,Преобразовать в прямоугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to square,Преобразовать в квадрат
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to polygon,Преобразовать в многоугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to regular polygon,Преобразовать в правильный многоугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Duplicate animation cel,Дублировать анимационный кадр
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Mark as Key Drawing  (○),Отметить как ключевой рисунок  (○)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Mark as Breakdown Drawing (△),Отметить как промежуточный рисунок (△)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Unmark,Снять отметку
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy and paste layer,Копировать и вставить слой
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Apply current exposure sheet to digital exposure sheet,Применить текущий экспозиционный лист к цифровому экспозиционному листу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Load changes to digital exposure sheet,Загрузить изменения цифрового экспозиционного листа
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Digital exposure sheet settings,Настройки цифрового экспозиционного листа
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Gradient,Градиент
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tone,Тон
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Inflate,Объём
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Drop shadow,Падающая тень
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Glow,Свечение
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Ver. 4.2 layout,Рабочая область версии 4.2
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Illustration,Иллюстрация
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to import some files. This may be due to the following:
+
+・The file was in an unsupported format.
+・The process was cancelled from the “Import 3D File” dialog.","Не удалось импортировать некоторые файлы. Возможные причины:
+
+・Неподдерживаемый формат файла.
+・Операция отменена в диалоге «Импорт 3D-файла»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Delete all selected tool and its tool groups. Do you want to proceed?,Удалить все выбранные инструменты и их группы. Продолжить?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Are you sure you want to delete the following tool?,Удалить следующий инструмент?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Are you sure you want to delete %s and the following %d tools?,Удалить %s и следующие инструменты (%d)?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to delete the selected tool group and its tools?,Удалить выбранную группу инструментов вместе с её инструментами?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Support and distribution for the 32-bit version of Clip Studio Paint you are currently using will be discontinued in the future.
+Once distribution ends, you will no longer be able to update to the latest version or reinstall the software from the website.
+You can keep using the 32-bit version of Clip Studio Paint that you already have installed.","Поддержка и распространение используемой 32-разрядной версии Clip Studio Paint в будущем будут прекращены.
+После прекращения распространения вы больше не сможете обновиться до последней версии или переустановить программу с сайта.
+Вы сможете продолжить пользоваться установленной 32-разрядной версией Clip Studio Paint."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Auto-save is disabled. 
+Please make sure you check the save status before closing any files, and save the file if necessary.
+If you want your file to automatically save at regular intervals, open Preferences > File 
+and turn on “Save interval”, and set the Save Method to “Overwrite.”","Автосохранение отключено.
+Перед закрытием файлов обязательно проверьте состояние сохранения и при необходимости сохраните файл.
+Чтобы сохранять файл автоматически через равные промежутки времени, откройте «Настройки > Файл»,
+ включите «Интервал сохранения» и выберите способ сохранения «Перезапись»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,There are no tools to restore.,Нет инструментов для восстановления.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You need to save the file in Clip Studio format (extension: clip) in order to use this function.
+Save the file in Clip Studio format, open the saved file and then try again.","Для использования этой функции необходимо сохранить файл в формате Clip Studio (расширение clip).
+Сохраните файл в формате Clip Studio, откройте его и повторите попытку."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to get data from the clipboard.
+Please open your app settings and check that you have permissions to paste to other apps.","Не удалось получить данные из буфера обмена.
+Откройте настройки приложения и проверьте наличие разрешения на вставку в другие приложения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to import from clipboard.
+Please copy the image to the clipboard again and use “Create New from Clipboard” again.","Не удалось импортировать из буфера обмена.
+Снова скопируйте изображение в буфер обмена и повторно выберите «Создать из буфера обмена»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"WebP image data was found on the clipboard, 
+but images with a width or height exceeding %d pixels cannot be imported. 
+Please resize the image and try again.","В буфере обмена найдено изображение WebP,
+но изображения шириной или высотой более %d пикселей невозможно импортировать.
+Измените размер изображения и повторите попытку."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Copied %s to the app.
+You can access it from File > Import > Movie.","Файл %s скопирован в приложение.
+Его можно открыть через «Файл > Импорт > Видео»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Copied %s to the app.
+You can access it from File > Import > Audio.","Файл %s скопирован в приложение.
+Его можно открыть через «Файл > Импорт > Аудио»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Copied %s to the app.
+You can access it from File > Import > Vector.","Файл %s скопирован в приложение.
+Его можно открыть через «Файл > Импорт > Вектор»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Copied %s to the app.
+You can access it from File > Import > Exposure sheet.","Файл %s скопирован в приложение.
+Его можно открыть через «Файл > Импорт > Экспозиционный лист»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Copied %s to the app.
+You can access it from File > Import > 3D data.","Файл %s скопирован в приложение.
+Его можно открыть через «Файл > Импорт > 3D-данные»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Download,Загрузки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Could not connect to Companion Mode as access to the local network is restricted.
+Open the App info screen in the system settings, tap Permissions > Nearby devices, and allow this permission.","Не удалось подключить режим Companion из-за ограничения доступа к локальной сети.
+Откройте сведения о приложении в настройках системы, нажмите «Разрешения > Устройства поблизости» и предоставьте разрешение."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"There is an unsaved canvas. 
+Switching to the App info screen in system settings will restart Clip Studio Paint,
+and may discard unsaved canvases.","Имеется несохранённый холст.
+При переходе на экран сведений о приложении в настройках системы Clip Studio Paint будет перезапущена,
+несохранённые холсты могут быть потеряны."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"If you edit the timeline or layer structure in Studio Mode, you will not be able to switch back to editing it as an animation in Simple Mode.","Если изменить временную шкалу или структуру слоёв в студийном режиме, дальнейшее редактирование анимации в упрощённом режиме станет невозможным."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The most recently edited canvas has been opened.,Открыт последний редактировавшийся холст.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You can open other past canvases from the File menu > Open.,Другие недавние холсты можно открыть через «Файл > Открыть».
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to save canvas, so the “Save recovery data for every operation” setting could not be changed.
+Please save any unsaved canvases and try again.","Не удалось сохранить холст, поэтому настройка «Сохранять данные восстановления при каждой операции» не была изменена.
+Сохраните все несохранённые холсты и повторите попытку."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Restoring canvas. It may take some time for the process to finish. Please do not minimize the app until the process is complete.,Восстановление холста. Процесс может занять некоторое время. Не сворачивайте приложение до завершения.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Not all edits may have been restored.,"Возможно, восстановлены не все изменения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"We have recovered a canvas with unsaved edits.
+
+Please save this canvas to keep the edits.","Восстановлен холст с несохранёнными изменениями.
+
+Сохраните этот холст, чтобы не потерять изменения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Press Browse and choose a folder for group work data.,Нажмите «Обзор» и выберите папку для данных совместной работы.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Press Browse and choose which folder to create the work folder in.,Нажмите «Обзор» и выберите расположение рабочей папки.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Press Browse and choose a save folder.,Нажмите «Обзор» и выберите папку для сохранения.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Brush,Кисть
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Turn this check on to create a project with multiple pages and specify the number of pages and layout.
+Even you create the files with this check off, you can switch to multiple-page layout later by using Add Page and Next Page 
+ in the Story menu.
+","Установите флажок, чтобы создать многостраничный проект и указать число страниц и макет.
+Даже если создать файлы без флажка, впоследствии можно переключиться на многостраничный макет с помощью команд «Добавить страницу» и «Следующая страница»
+ в меню «История».
+"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"If you delete the Downloads tool, all tools in the group will be deleted, and the auto-install setting will be turned off. Would you like to continue?","Если удалить инструмент «Загрузки», все инструменты в группе будут удалены, а автоматическая установка отключена. Продолжить?"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Distance,Расстояние
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Shadow color,Цвет тени
+742DEA58-ED6B-4402-BC11-20DFC6D08040,No. of tool icons,Количество значков инструментов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Shadow intensity,Интенсивность тени
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Shine,Блеск
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Light source direction (X),Направление источника света (X)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Light source direction (Y),Направление источника света (Y)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"All tools in the Tool palette and Tool Group palette will be reset to their original defaults.
+Any added tools will be deleted.
+Shortcuts assigned to tools will also reset to their original defaults.
+","Все инструменты на палитрах инструментов и групп инструментов будут сброшены к исходным настройкам.
+Добавленные инструменты будут удалены.
+Горячие клавиши инструментов также будут сброшены к исходным настройкам.
+"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Brush shapes 
+registered to the Advanced Tool Settings palette 
+will be reset to their original defaults.
+Any added brush shapes 
+will be deleted.","Формы кистей,
+ зарегистрированные на палитре расширенных настроек инструмента,
+ будут сброшены к исходным настройкам.
+Добавленные формы кистей
+ будут удалены."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"All settings under Tab-Mate Controller Settings 
+and Quick Menu Settings
+ will be reset to their original defaults.","Все настройки контроллера Tab-Mate
+ и быстрого меню
+ будут сброшены к исходным настройкам."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Settings for items in the Layer Properties palette 
+will be reset to their original defaults.","Настройки элементов палитры свойств слоя
+ будут сброшены к исходным настройкам."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to revert Tab-Mate Controller Settings to their original defaults?,Восстановить настройки контроллера Tab-Mate по умолчанию?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All,Все
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Image material,Материал изображения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show properties bar,Показать панель свойств
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Frame,Кадр
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Balloon,Выноска
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Reflect opacity,Учитывать непрозрачность
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Lowers the opacity of the edge to match the opacity of the stroke, blending the appearance naturally",Уменьшает непрозрачность края в соответствии с непрозрачностью штриха для естественного смешивания
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Style,Стиль
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select the style of watercolor edge,Выберите стиль акварельного края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust how much the edge color changes,Настройте степень изменения цвета края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Vividness,Насыщенность
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust how vivid the edge effect is,Настройте выраженность эффекта края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material properties,Свойства материала
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit user tags,Редактировать пользовательские теги
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle checkbox visibility,Переключить видимость флажков
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Switch to large thumbnails,Крупные миниатюры
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Switch to small thumbnails,Мелкие миниатюры
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Switch to detailed thumbnails,Подробные миниатюры
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Create new user tag,Создать пользовательский тег
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit tag,Редактировать тег
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Delete tag,Удалить тег
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Search in ""%s""",Поиск в «%s»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show material folders,Показать папки материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Save folder for materials,Папка сохранения материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,This will delete %d tags. The tags will be deleted from all materials with this tag. Do you want to continue?,Будет удалено тегов: %d. Теги будут удалены у всех материалов с этим тегом. Продолжить?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,This will change the tag name. The change will be applied to all materials with this tag. Do you want to continue?,Название тега изменится у всех материалов с этим тегом. Продолжить?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Exporting tags,Экспорт тегов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search tags,Искать теги
+742DEA58-ED6B-4402-BC11-20DFC6D08040,User tags,Пользовательские теги
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The tag “%s” already exists. Please choose a different tag name.,Тег «%s» уже существует. Выберите другое название.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Deleting tag,Удаление тега
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Renaming tag,Переименование тега
+742DEA58-ED6B-4402-BC11-20DFC6D08040,New tag,Новый тег
+742DEA58-ED6B-4402-BC11-20DFC6D08040,New user tag,Новый пользовательский тег
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Display search bar,Показать строку поиска
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to load material lists and brushes.
+Please close all Clip Studio applications and launch them again.","Не удалось загрузить списки материалов и кисти.
+Закройте все приложения Clip Studio и запустите их снова."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Reset tag list filters,Сбросить фильтры списка тегов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Make changes to the appearance of the material list,Изменить внешний вид списка материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle fixed view and pop-up view,Переключить закреплённый и всплывающий режимы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Filter by tag,Фильтровать по тегу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Pop up material folders,Всплывающий список папок материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Pop up tag list,Всплывающий список тегов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search for materials by keyword,Поиск материалов по ключевому слову
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search for materials by tag,Поиск материалов по тегу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search related materials,Поиск похожих материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material list appearance,Внешний вид списка материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Lock as top pin,Закрепить сверху
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show command bar below list,Показать панель команд под списком
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show option bar,Показать панель параметров
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Display within folders,Отображать содержимое папок
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Materials (including subfolder contents),Материалы (включая содержимое вложенных папок)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Subfolders and materials,Вложенные папки и материалы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change Order/Move,Изменить порядок / переместить
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material folder,Папка материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Large thumbnails,Крупные эскизы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Small thumbnails,Мелкие эскизы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select sorting method for materials,Выберите способ сортировки материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change material thumbnail appearance,Изменить вид миниатюр материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Use same tool as canvas,"Использовать тот же инструмент, что и на холсте"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register current tool,Зарегистрировать текущий инструмент
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can set the assigned actions of modifier keys as well as mouse input such as the mouse wheel and right-click.
+How to set modifier keys:
+1. For each key entry or mouse input, select the action you want to assign from the list.
+2. To change the general settings, choose “General settings”.
+3. Click OK to apply your changes.
+3. When selecting a tool, you can change the input process and output process of that tool. Settings will be shared with other tools that have the same input and output processes. 
+4. Click OK to apply your changes.","Можно назначать действия клавиш-модификаторов и кнопок мыши, включая колёсико и правую кнопку.
+Настройка клавиш-модификаторов:
+1. Для каждой клавиши или кнопки мыши выберите назначаемое действие из списка.
+2. Чтобы изменить общие настройки, выберите «Общие настройки».
+3. Нажмите OK, чтобы применить изменения.
+3. При выборе инструмента можно изменять обработку ввода и вывода этого инструмента. Настройки будут общими для инструментов с одинаковой обработкой ввода и вывода.
+4. Нажмите OK, чтобы применить изменения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can set the assigned actions of modifier keys.
+
+ How to set modifier keys:
+ 1. For each key entry, select the action you want to assign from the list. 
+2. Select “General” in the dropdown to use the general settings. To change the general settings, select “General settings”.
+3. When selecting a tool, you can change the input and output processing to be set. Settings will be shared with other tools that have the same input and output processes. 
+4. Click OK to apply your changes.","Можно назначать действия клавиш-модификаторов.
+
+Настройка клавиш-модификаторов:
+1. Для каждой клавиши выберите назначаемое действие из списка.
+2. Выберите «Общие» в списке, чтобы использовать общие настройки. Для их изменения выберите «Общие настройки».
+3. При выборе инструмента можно изменять обработку ввода и вывода. Настройки будут общими для инструментов с одинаковой обработкой ввода и вывода.
+4. Нажмите OK, чтобы применить изменения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show canvas frame,Показать рамку холста
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Background,Фон
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Hand model for pose materials,Модель кисти руки для материалов поз
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Import settings for FBX files,Настройки импорта файлов FBX
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Import settings,Настройки импорта
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Ver. 5.0.0 and earlier,Версия 5.0.0 и более ранние
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Directional light mode,Режим направленного света
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Make directional light follow the camera,Привязать направленный свет к камере
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Lock the angle of directional light within the space,Зафиксировать угол направленного света в пространстве
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Limit the display scale of tools and gestures,Ограничить масштаб отображения инструментов и жестов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Dot,Точки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Brush size and Triangle,Размер кисти и треугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Brush shape and triangle,Форма кисти и треугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Save recovery data for every operation,Сохранять данные восстановления при каждой операции
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Save interval: ,Интервал сохранения: 
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Choose whether to save over the original project with recovery information or discard it.,"Выберите, сохранять ли данные восстановления поверх исходного проекта или удалять их."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Clipboard,Буфер обмена
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy image data to the system clipboard when copying images,Копировать данные изображения в системный буфер обмена при копировании изображений
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Turn this on to allow copied images to be pasted to other apps,Включите для вставки скопированных изображений в другие приложения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,New text properties,Свойства нового текста
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Selected text tool properties,Свойства выбранного текстового инструмента
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Prediction method,Метод прогнозирования
+742DEA58-ED6B-4402-BC11-20DFC6D08040,System default,По умолчанию в системе
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Optimize for S Pen,Оптимизация для S Pen
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Stabilization only,Только стабилизация
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add selected tool,Добавить выбранный инструмент
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to revert Quick Menu Settings to their original defaults?,Восстановить настройки быстрого меню по умолчанию?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Press Browse and choose a save folder to manage multiple pages.,Нажмите «Обзор» и выберите папку для сохранения многостраничного проекта.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"""%s"" is already used in 
+
+%s
+
+Every time you press the key, it will switch between tools using the same shortcut.","Клавиша «%s» уже используется в
+
+%s
+
+При каждом нажатии клавиши будут переключаться инструменты с одинаковым сочетанием клавиш."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"How to set a shortcut:
+1. Select an item and tap “Edit shortcut”, then assign the shortcut by pressing the key.
+2. Shortcuts can be assigned to tools and tool groups.
+3. Select OK to update the changes.","Настройка горячей клавиши:
+1. Выберите элемент, нажмите «Редактировать сочетание клавиш» и назначьте сочетание нажатием клавиши.
+2. Сочетания можно назначать инструментам и группам инструментов.
+3. Нажмите OK, чтобы применить изменения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"
+
+The dialog closes automatically 
+when you release the modifier keys.","
+
+Диалог закроется автоматически,
+ когда вы отпустите клавиши-модификаторы."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit text properties,Редактировать свойства текста
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show tool group name,Показать название группы инструментов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All supported formats|*.sut;*.abr;*.sutg|Tool file|*.sut|Tool group file|*.sutg|Photoshop brush file|*.abr,Все поддерживаемые форматы|*.sut;*.abr;*.sutg|Файл инструмента|*.sut|Файл группы инструментов|*.sutg|Файл кисти Photoshop|*.abr
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All supported formats|*.sut;*.abr|Tool file|*.sut|Photoshop brush file|*.abr,Все поддерживаемые форматы|*.sut;*.abr|Файл инструмента|*.sut|Файл кисти Photoshop|*.abr
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tool file|*.sut,Файл инструмента|*.sut
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tool group file|*.sutg,Файл группы инструментов|*.sutg
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You cannot import tool files in Clip Studio Paint Debut.,Импорт файлов инструментов в Clip Studio Paint Debut недоступен.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Exporting image materials included in tools...,"Экспорт материалов изображений, входящих в инструменты..."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Importing image materials included in tools...,"Импорт материалов изображений, входящих в инструменты..."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The following tool files already exist. Do you want to replace them?,Следующие файлы инструментов уже существуют. Заменить их?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,%s and the following %d tool files already exist. Do you want to replace them?,Файл %s и следующие файлы инструментов (%d) уже существуют. Заменить их?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Failed to export tools.,Не удалось экспортировать инструменты.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to restore the following tools to their default settings?,Восстановить настройки следующих инструментов по умолчанию?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to restore %s and the following %d tools to the default settings?,Восстановить настройки по умолчанию для %s и следующих инструментов (%d)?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to replace the existing default settings and save the current settings as default for the following tools?,Заменить прежние настройки по умолчанию текущими настройками следующих инструментов?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to replace the existing default settings and save the current settings as default for %s and the following %d tools?,Заменить прежние настройки по умолчанию текущими настройками %s и следующих инструментов (%d)?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search for tools on ASSETS,Поиск инструментов в ASSETS
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Saturated line,Линии фокусировки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Pattern,Узор
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Icon color,Цвет значка
+742DEA58-ED6B-4402-BC11-20DFC6D08040,A tool with this name already exists. Do you want to use the same name?,Инструмент с таким названием уже существует. Использовать то же название?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Custom image,Пользовательское изображение
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Hand,Рука
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Decoration,Украшение
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Cross-hatching,Перекрёстная штриховка
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Import from clipboard,Импорт из буфера обмена
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sub View palette,Палитра «Дополнительный вид»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Please set up the installation path for the digital exposure sheet first.
+You can find details from the following page.","Сначала укажите путь установки цифрового экспозиционного листа.
+Подробности приведены на следующей странице."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Installation path for Digital Exposure Sheet,Путь установки цифрового экспозиционного листа
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Rename tool,Переименовать инструмент
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Icon,Значок
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Set the brush size (line width). 
+To add variety to your line width, click the button to the right of the slider to open the Dynamics dialog box, where you can link brush size to pen pressure or other dynamics.
+","Задайте размер кисти (ширину линии).
+Чтобы разнообразить ширину линии, нажмите кнопку справа от ползунка и откройте диалог динамики, где можно связать размер кисти с нажимом пера или другими параметрами динамики.
+"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The Stabilization and Post-correction settings reduce jitters to create smoother lines. 
+ Stabilization smooths lines by delaying the input from the tablet, while Post-correction smooths the line after it is drawn. 
+ Taper gradually reduces the pen pressure as the pen is lifted from the tablet. When pen pressure is assigned to line width, the line tapers off at the end.","Стабилизация и посткоррекция уменьшают дрожание и делают линии более плавными.
+Стабилизация сглаживает линии, задерживая ввод с планшета, а посткоррекция сглаживает линию после рисования.
+Сужение постепенно уменьшает нажим пера при его подъёме с поверхности планшета. Если нажим пера связан с шириной линии, линия сужается в конце."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Turn on Watercolor edge to add an edge to your brush strokes. Combine this with textures for a watercolor effect.,"Включите акварельный край, чтобы добавить обводку к штрихам кисти. Сочетайте его с текстурами для эффекта акварели."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Switch material sets for 3D objects and edit properties such as the color and surface finish of each material.,"Переключайте наборы материалов 3D-объектов и редактируйте свойства каждого материала, например цвет и отделку поверхности."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust the shape of the 3D hand model.,Настройте форму 3D-модели кисти руки.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust settings for the 3D hand pose.,Настройте позу 3D-модели кисти руки.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust the features of the 3D hand model.,Настройте особенности 3D-модели кисти руки.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Reset selected tool to default settings,Сбросить выбранный инструмент к настройкам по умолчанию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Save current settings as default for this tool,Сохранить текущие настройки инструмента как настройки по умолчанию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy to all tools within this group,Копировать во все инструменты этой группы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy to all tools within this tool,Копировать во все инструменты внутри этого инструмента
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy to all tools,Копировать во все инструменты
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Lock tool and do not save changes,Заблокировать инструмент и не сохранять изменения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Apply selected brush shape to tool,Применить выбранную форму кисти к инструменту
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The canvas cannot be edited because it contains old-format 3D layers.
+Old-format 3D layers can only be edited on the Windows and macOS Versions 4.1.4 or earlier.
+
+You may be able to edit the canvas by performing the following operations on the device where this canvas was created.
+・ Rasterize the old-format 3D layers
+・ (For Ver. 1.13.0 or later only) Change the setting to save version compatibility information under Preferences > File details, and then save the canvas under a new name (Save As).","Холст невозможно редактировать, поскольку он содержит 3D-слои старого формата.
+3D-слои старого формата можно редактировать только в версиях 4.1.4 и ранее для Windows и macOS.
+
+Возможно, холст удастся отредактировать после следующих операций на устройстве, где он был создан.
+・Растеризуйте 3D-слои старого формата.
+・(Только для версии 1.13.0 и новее) Измените параметр сохранения сведений о совместимости версий в разделе «Настройки > Сведения о файле», затем сохраните холст под новым именем («Сохранить как»)."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,%s cannot be used on the following layers.,Функцию %s нельзя использовать на следующих слоях.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Could not apply ^2%s to ^0%s and ^1%d other layers.,Не удалось применить ^2%s к ^0%s и другим слоям (^1%d).
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You cannot use %s on a selection layer or Quick Mask while another layer is selected.,"Функцию %s нельзя использовать на слое выделения или быстрой маске, пока выбран другой слой."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Cannot use %s as the layer blending modes are different.,"Нельзя использовать %s, поскольку режимы наложения слоёв различаются."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All supported formats|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.bvh;*.stl|CLIP STUDIO Character format (*.cs3c)|*.cs3c|CLIP STUDIO Object format (*.cs3o)|*.cs3o|CLIP STUDIO Background format (*.cs3s)|*.cs3s|fbx (*.fbx)|*.fbx|lwo (*.lwo)|*.lwo|lws (*.lws)|*.lws|obj (*.obj)|*.obj|gltf (*.gltf)|*.gltf|glb (*.glb)|*.glb|vrm (*.vrm)|*.vrm|bvh (*.bvh)|*.bvh|stl (*.stl)|*.stl,Все поддерживаемые форматы|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.bvh;*.stl|Формат персонажа CLIP STUDIO (*.cs3c)|*.cs3c|Формат объекта CLIP STUDIO (*.cs3o)|*.cs3o|Формат фона CLIP STUDIO (*.cs3s)|*.cs3s|fbx (*.fbx)|*.fbx|lwo (*.lwo)|*.lwo|lws (*.lws)|*.lws|obj (*.obj)|*.obj|gltf (*.gltf)|*.gltf|glb (*.glb)|*.glb|vrm (*.vrm)|*.vrm|bvh (*.bvh)|*.bvh|stl (*.stl)|*.stl
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy layer and paste to track,Копировать слой и вставить на дорожку
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The existing assigned cel will be overwritten.
+Do you want to continue?","Назначенный анимационный кадр будет перезаписан.
+Продолжить?"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to import from clipboard.
+Please copy the image to the clipboard again and try pasting again.","Не удалось импортировать из буфера обмена.
+Скопируйте изображение снова и повторите вставку."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Could not transform to the selected shape because the original stroke is not similar enough.
+It has been converted to a similar shape.","Не удалось преобразовать штрих в выбранную фигуру, поскольку исходный штрих недостаточно похож на неё.
+Он был преобразован в похожую фигуру."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle reflect opacity on edge,Переключить учёт непрозрачности края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change watercolor edge style,Изменить стиль акварельного края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change strength of watercolor edge,Изменить силу акварельного края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change vividness of watercolor edge,Изменить насыщенность акварельного края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change 3D model’s hand appearance,Изменить вид кисти руки 3D-модели
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change 3D model’s head appearance,Изменить вид головы 3D-модели
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change the base mix of the 3D head model,Изменить смешивание базовых форм 3D-модели головы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show/hide guide lines on head model,Показать или скрыть направляющие модели головы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change the 3D hand model base,Изменить базовую форму 3D-модели кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Reset the 3D hand model to basic,Сбросить 3D-модель кисти руки к базовой форме
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle hand mixer limits,Переключить ограничения смешивания форм кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change 3D hand visibility,Изменить видимость 3D-модели кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change 3D hand parts,Изменить части 3D-модели кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Reset 3D hand parts,Сбросить части 3D-модели кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Flip 3D hand model,Отразить 3D-модель кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle directional light linked to camera,Переключить привязку направленного света к камере
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change whether the fog comes from above or below,Изменить направление тумана (сверху или снизу)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit 3D object material,Редактировать материал 3D-объекта
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change material set of 3D object,Изменить набор материалов 3D-объекта
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Apply a 3D pose sequence to an animation folder,Применить последовательность 3D-поз к папке анимации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Pose,Поза
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Pose sequence,Последовательность поз
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Character,Персонаж
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Hand model,Модель руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust parts,Настроить части
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Primitive,Примитив
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Panorama,Небесная сфера
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Texture,Текстура
+742DEA58-ED6B-4402-BC11-20DFC6D08040,3D hand model,3D-модель кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Links the directional light to the camera direction,Связывает направление направленного света с направлением камеры
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Fog height,Высота тумана
+742DEA58-ED6B-4402-BC11-20DFC6D08040,From below,Снизу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,From above,Сверху
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set whether the fog appears from above or below,"Выберите, откуда появляется туман: сверху или снизу"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Head,Голова
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Apply to animation folder,Применить к папке анимации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Applies a pose sequence to an animation folder,Применяет последовательность поз к папке анимации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Face,Лицо
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Hair,Волосы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Body,Тело
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Batch export textures,Пакетный экспорт текстур
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Export all textures of the 3D character,Экспортировать все текстуры 3D-персонажа
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Export all textures of the 3D object,Экспортировать все текстуры 3D-объекта
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material set,Набор материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Material list,Список материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Opens the material list,Открывает список материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show guides,Показать направляющие
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show guide lines for parts of the head model,Показать направляющие для частей модели головы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show neck,Показать шею
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set whether to show the neck on the head model,"Выберите, отображать ли шею модели головы"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register pose,Зарегистрировать позу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register pose as material,Зарегистрировать позу как материал
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register hand shape as material,Зарегистрировать форму кисти руки как материал
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register shape as material,Зарегистрировать форму как материал
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Flip left/right,Отразить слева направо
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Flip the hand model from left to right or vice versa,Отразить модель левой кисти руки в правую или наоборот
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Hand mixer,Смешивание форм кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select the type of hand,Выберите тип кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show hand details,Показать детали кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show the detail of the hand features,Показать особенности кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust the hand features,Настроить особенности кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show wrist,Показать запястье
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set whether to show the wrist on the hand model,"Выберите, отображать ли запястье модели кисти руки"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edit material,Редактировать материал
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Shader,Шейдер
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Metallic,Металличность
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Roughness,Шероховатость
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Diffused light,Рассеянный свет
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Specular light,Зеркальный свет
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Legacy (Gouraud),Устаревший (Гуро)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Basic (Phong),Базовый (Фонг)
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toon,Мультяшный
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Realistic,Реалистичный
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The current surface finish cannot be converted exactly, so it will be converted to a close approximation.","Текущую отделку поверхности невозможно точно преобразовать, поэтому будет использован близкий вариант."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"A blank texture image produces the same effect as no texture, 
+so the texture has been removed.","Пустое изображение текстуры даёт тот же эффект, что и отсутствие текстуры,
+поэтому текстура была удалена."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Ambient occlusion,Фоновое затенение
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select how light reflection and shading are rendered,Выберите способ отображения отражений света и затенения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set the base color,Задать базовый цвет
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets surface bumps using a normal texture,Задаёт неровности поверхности с помощью карты нормалей
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets the surface roughness,Задаёт шероховатость поверхности
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets the intensity of metallic reflection,Задаёт интенсивность металлических отражений
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets the color that makes the surface appear to glow,Задаёт цвет свечения поверхности
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set the strength of the glow,Задать интенсивность свечения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets the intensity of shadows in crevices,Задаёт интенсивность теней в углублениях
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set the color for areas that are not hit by direct light.,"Задать цвет участков, на которые не попадает прямой свет."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets the color of highlights from light reflection,Задаёт цвет бликов от отражённого света
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set the opacity,Задать непрозрачность
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sets the spread of highlights from light reflection,Задаёт рассеивание бликов от отражённого света
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Shows the texture thumbnail,Показывает миниатюру текстуры
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select a texture from files,Выбрать текстуру из файлов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select a texture from the material library,Выбрать текстуру из библиотеки материалов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Remove texture,Удалить текстуру
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Reset material to the default settings,Сбросить материал к настройкам по умолчанию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select from canvas,Выбрать на холсте
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Select a 3D object on the canvas to select its material,"Выберите 3D-объект на холсте, чтобы выбрать его материал"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Opens a dialog to edit the material,Открывает диалог редактирования материала
+742DEA58-ED6B-4402-BC11-20DFC6D08040,New 3D hand model,Новая 3D-модель кисти руки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,This object does not have a texture to export.,У этого объекта нет текстуры для экспорта.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Could not find the specified folder.,Не удалось найти указанную папку.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Could not export as the export folder contains files with the same name as the files to be exported.,Не удалось выполнить экспорт: в папке назначения уже есть файлы с такими именами.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The export folder contains files with the same name as the files to be exported.
+Do you want to overwrite the existing files?","В папке назначения уже есть файлы с такими именами.
+Перезаписать существующие файлы?"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Connected to Easel,Подключено к Easel
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Connecting...,Соединение...
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Stream,Трансляция
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Syncing,Синхронизация
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Paused,Приостановлено
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Streaming,Идёт трансляция
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Share entire window,Показать всё окно
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Share canvas,Показать холст
+742DEA58-ED6B-4402-BC11-20DFC6D08040,End stream,Завершить трансляцию
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Mac settings are required to start live streaming. Please allow Screen Recording for Clip Studio Paint.,Для запуска прямой трансляции необходимо настроить macOS. Разрешите Clip Studio Paint запись экрана.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Time remaining: %d:%02d / %d:00,Осталось: %d:%02d / %d:00
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to end the stream?,Завершить трансляцию?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Stop syncing Easel,Остановить синхронизацию Easel
+742DEA58-ED6B-4402-BC11-20DFC6D08040,An unexpected error has occurred. Please try again later.,Произошла непредвиденная ошибка. Повторите попытку позже.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Easel connection ended due to server maintenance.,Подключение к Easel прервано из-за технического обслуживания сервера.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Please log in to Clip Studio Paint using your linked Clip Studio account and try connecting your Easel again.,Войдите в Clip Studio Paint с помощью связанной учётной записи Clip Studio и повторите подключение к Easel.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Couldn't start the stream. If this keeps happening, please try reconnecting your Easel.","Не удалось начать трансляцию. Если ошибка повторится, переподключитесь к Easel."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Failed to close the stream. The stream will end shortly after closing Clip Studio Paint.,Не удалось завершить трансляцию. Она завершится вскоре после закрытия Clip Studio Paint.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Couldn't pause. If this keeps happening, please try reconnecting your Easel.","Не удалось приостановить трансляцию. Если ошибка повторится, переподключитесь к Easel."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Couldn't resume streaming. If this keeps happening, please try reconnecting your Easel.","Не удалось возобновить трансляцию. Если ошибка повторится, переподключитесь к Easel."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Failed to pause the stream, so the stream ended.","Не удалось приостановить трансляцию, поэтому она была завершена."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Mac settings are required to start live streaming. Please see below for details.,Для запуска прямой трансляции необходимо настроить macOS. Подробности см. ниже.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Settings have changed and the app does not have permission to connect to the Easel.,"Настройки изменились, и у приложения больше нет разрешения на подключение к Easel."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Settings have changed and streaming is no longer permitted.,"Настройки изменились, и трансляция больше не разрешена."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Disconnected from your Easel because the space was removed.,"Подключение к Easel прервано, поскольку пространство было удалено."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You need a license to stream your canvas. Please register a license to use this feature.,"Для трансляции холста необходима лицензия. Зарегистрируйте лицензию, чтобы использовать эту функцию."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,%d minutes until stream ends.,До завершения трансляции осталось %d мин.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The stream has ended because the time limit was reached.,"Трансляция завершена, поскольку истекло отведённое время."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Stream ended. Please purchase a license to continue streaming.,"Трансляция завершена. Чтобы продолжить, приобретите лицензию."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The app needs permissions to livestream drawing. Proceed?,Для прямой трансляции рисования приложению необходимы разрешения. Продолжить?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Please allow permissions, then select Clip Studio Paint and start the stream.","Предоставьте разрешения, затем выберите Clip Studio Paint и запустите трансляцию."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Allow permissions,Предоставить разрешения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Easel Link Notifications,Уведомления Easel Link
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The file cannot be imported as there is no active canvas with the timeline enabled.
+Open a canvas that can import an exposure sheet and run the command “Load changes to digital exposure sheet”.","Не удалось импортировать файл, поскольку нет активного холста с включённой временной шкалой.
+Откройте холст, поддерживающий импорт экспозиционного листа, и выполните команду «Загрузить изменения цифрового экспозиционного листа»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The file cannot be imported as there is no active canvas that can import exposure sheets.
+Enable the timeline on the canvas and run the command “Load changes to digital exposure sheet”.","Не удалось импортировать файл, поскольку нет активного холста, поддерживающего импорт экспозиционного листа.
+Включите временную шкалу на холсте и выполните команду «Загрузить изменения цифрового экспозиционного листа»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Open the canvas to which you want to apply the exposure sheet information and run the command “Load changes to digital exposure sheet”.,"Откройте холст, к которому нужно применить сведения экспозиционного листа, и выполните команду «Загрузить изменения цифрового экспозиционного листа»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Failed to import tool.,Не удалось импортировать инструмент.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Default tools cannot be deleted in Clip Studio Paint Debut.,В Clip Studio Paint Debut нельзя удалять инструменты по умолчанию.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Brush images or paper textures in the added tools may be damaged. 
+ Please delete the added tools.","Изображения кистей или текстуры бумаги в добавленных инструментах могут быть повреждены.
+Удалите добавленные инструменты."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Brush images or paper textures in the added tool “%s” may be corrupted.,Изображения кистей или текстуры бумаги в добавленном инструменте «%s» могут быть повреждены.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Could not find a tool named “%s”.
+Create a new custom tool.","Инструмент «%s» не найден.
+Создайте новый пользовательский инструмент."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You cannot add tool groups to the Downloads tool.,Нельзя добавлять группы инструментов в инструмент «Загрузки».
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You cannot move the Downloads tool group.,Нельзя переместить группу инструментов «Загрузки».
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The appearance of the perspective ruler grid has changed.
+The appearance may look different in Ver. 4.2 and earlier even if the Grid Size value is the same.
+If opening this clip file in Ver. 4.2 or earlier, the grid size may change.","Внешний вид сетки перспективной линейки изменился.
+В версиях 4.2 и ранее внешний вид может отличаться даже при одинаковом размере сетки.
+При открытии этого файла clip в версии 4.2 или ранее размер сетки может измениться."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Failed to register material.,Не удалось зарегистрировать материал.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Blur range,Радиус размытия
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Glow range,Радиус свечения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Quadrilateral,Четырёхугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Equilateral triangle,Равносторонний треугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Regular polygon,Правильный многоугольник
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change to rectangle/regular polygon/circle,Преобразовать в прямоугольник / правильный многоугольник / круг
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Register layer as template material,Зарегистрировать слой как материал шаблона
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"%s will reset to their original defaults.
+- Registered buttons will be deleted.
+- Button positions will reset to their original defaults. 
+- Image files and background colors set up for icons will be retained even after deletion.
+ Would you like to proceed?","Настройки %s будут сброшены к исходным значениям.
+- Зарегистрированные кнопки будут удалены.
+- Положения кнопок будут сброшены к исходным значениям.
+- Файлы изображений и цвета фона значков сохранятся даже после удаления.
+ Продолжить?"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle “exclude balloon layers from reference”,Переключить «Исключить слои речевых облаков из образца»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Toggle “exclude balloon layers from selection”,Переключить «Исключить слои речевых облаков из выделения»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You can create an empty color set here. Try adding your favorite colors to paint with.,Здесь можно создать пустой набор цветов. Попробуйте добавить любимые цвета для рисования.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add an outline effect to make your drawings stand out,"Добавьте обводку, чтобы рисунок выделялся"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can use border effects to add an outline, as well as change the thickness and color.
+Let’s try it out in this tutorial.","Эффекты границы позволяют добавить обводку и изменить её толщину и цвет.
+Попробуем в этом уроке."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap to open menu,"Нажмите, чтобы открыть меню"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You can find border settings in the layer settings menu. Let’s take a look.,Настройки границы находятся в меню настроек слоя. Посмотрим.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Border effects”,Нажмите «Эффекты границы»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You can apply border effects from here.,Здесь можно применить эффекты границы.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Turn on the border effect,Включить эффект границы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Turn this on to add a border around the cat.,"Включите этот параметр, чтобы добавить обводку вокруг кота."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Change edge thickness or color,Изменить толщину или цвет края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Use the sliders to change the thickness or color of the outline.
+You can also apply border effects to folders. For example, you can apply the effect around an entire character drawn on multiple layers in one folder.","Используйте ползунки для изменения толщины или цвета обводки.
+Эффекты границы можно также применять к папкам. Например, можно обвести целого персонажа, нарисованного на нескольких слоях одной папки."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,How to use border effects,Как использовать эффекты границы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can also apply border effects to folders.
+This way, you can apply the effect around multiple layers at once.
+ 
+It’s perfect for making your character stand out, or adding outlines for stickers!","Эффекты границы можно применять и к папкам.
+Так вы сможете обвести несколько слоёв одновременно.
+
+Это отлично подходит для выделения персонажа или создания обводки стикеров!"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Light source direction ,Направление источника света 
+742DEA58-ED6B-4402-BC11-20DFC6D08040,CLIP STUDIO formats|*.clip;*.lip;*.csnf|CLIP STUDIO PAINT page management files|*.cmc|Photoshop formats|*.psd;*.psb|Images|*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.gif|Movie files|*.mp4|3D files|*.cs3c;*.cs3o;*.cs3s;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.fbx;*.bvh|Audio files|*.wav;*.mp3;*.ogg|Setting files|*.sut;*.cls;*.aco;*.laf;*.abr;*.ttf;*.ttc;*.otf;*.otc;*.cgs;*.grd;*.sutg|Other|*.ipv;*.kako;*.svg;*.pdf;*.xdts,Форматы CLIP STUDIO|*.clip;*.lip;*.csnf|Файлы управления страницами CLIP STUDIO PAINT|*.cmc|Форматы Photoshop|*.psd;*.psb|Изображения|*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.gif|Видео|*.mp4|3D-файлы|*.cs3c;*.cs3o;*.cs3s;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.fbx;*.bvh|Аудиофайлы|*.wav;*.mp3;*.ogg|Файлы настроек|*.sut;*.cls;*.aco;*.laf;*.abr;*.ttf;*.ttc;*.otf;*.otc;*.cgs;*.grd;*.sutg|Другие|*.ipv;*.kako;*.svg;*.pdf;*.xdts
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Recently used fonts,Недавно использованные шрифты
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search all fonts,Поиск по всем шрифтам
+742DEA58-ED6B-4402-BC11-20DFC6D08040,No search results,Ничего не найдено
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Please check the spelling or try a new word.,Проверьте написание или попробуйте другое слово.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add font from files,Добавить шрифт из файлов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add font from device,Добавить шрифт с устройства
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Text: Add letters to the canvas,Текст: добавьте надписи на холст
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Puppet warp: Adjust poses or elements of your drawing,Марионеточная деформация: измените позы или части рисунка
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Sub color: Use two colors at once,Дополнительный цвет: используйте два цвета одновременно
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Blending brushes: Mix colors together,Кисти смешивания: смешивайте цвета
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Text tool,Инструмент «Текст»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Tap the canvas to add text at that position.
+You can edit the font, color, and text size.","Нажмите на холст, чтобы добавить текст в этом месте.
+Можно изменить шрифт, цвет и размер текста."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can adjust poses or shapes without having to redraw.
+Tap to place pins on joints and extremities, then drag pins or rotate around handles to adjust the position or angle.","Можно корректировать позы и формы, не перерисовывая их.
+Нажмите, чтобы поставить точки на суставах и конечностях, затем перетаскивайте точки или поворачивайте маркеры для изменения положения и угла."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Some brushes and gradient tools use both the main and sub colors.,Некоторые кисти и инструменты градиента используют основной и дополнительный цвета.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Blending brushes,Кисти смешивания
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can blend on the canvas with the existing colors, drag the color out, or blur colors together.
+Find the best effect for your painting style.","Можно смешивать имеющиеся цвета на холсте, растягивать цвет или размывать переходы.
+Найдите эффект, который подходит вашему стилю рисования."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"After drawing a shape, hold the stylus in place for a moment to automatically convert your freehand shape to straight lines or clean shapes.","Нарисовав фигуру, на мгновение удержите перо на месте, чтобы автоматически преобразовать рисунок от руки в прямые линии или аккуратные фигуры."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy layer,Копировать слой
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Paste layer,Вставить слой
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All materials,Все материалы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copy storage usage,Скопировать сведения об использовании хранилища
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Checking storage usage,Проверка использования хранилища
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Copied successfully,Скопировано
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Animate steam in a drawing,Анимируйте пар на рисунке
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Create a steam animation,Создайте анимацию пара
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"In Simple Mode, you can create flipbook-style animations. 
+Let’s learn the features while creating an animation.","В упрощённом режиме можно создавать покадровую анимацию.
+Освоим функции на примере создания анимации."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap a frame,Нажмите на кадр
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"These frames represent each “page” of the flipbook animation.
+Tap to add a new frame.","Эти кадры представляют отдельные страницы покадровой анимации.
+Нажмите, чтобы добавить новый кадр."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap to make a duplicate frame,"Нажмите, чтобы дублировать кадр"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"In this tutorial, we’re animating only the steam, so let’s copy this frame.
+ 
+When you want to redraw the whole frame, tap the “ + “ icon on the right side to make a new empty frame.","В этом уроке мы анимируем только пар, поэтому скопируем этот кадр.
+
+Если нужно перерисовать весь кадр, нажмите значок «+» справа, чтобы создать новый пустой кадр."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap the steam layer,Нажмите на слой с паром
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Let’s remove the steam so we can redraw it.
+Open the Layer Details menu.","Удалим пар, чтобы нарисовать его заново.
+Откройте меню сведений о слое."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Clear Layer”,Нажмите «Очистить слой»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,This deletes everything on the layer without deleting the layer itself.,"Всё содержимое слоя будет удалено, но сам слой останется."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Onion skin lets you see the previous frame at a low opacity. This helps compare the motion to the current frame, so you can decide how to draw.
+ 
+You can turn onion skin off from the Timeline palette’s right-hand menu.","Калька позволяет видеть предыдущий кадр с низкой непрозрачностью. Это помогает сравнить движение с текущим кадром и понять, что рисовать дальше.
+
+Кальку можно отключить в меню справа на палитре временной шкалы."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Draw the steam,Нарисуйте пар
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Using the onion skin as a reference, draw the steam for each frame.
+ 
+You can add more frames for a smoother motion. Draw as many frames as you want to complete your animation.","Используя кальку как образец, нарисуйте пар для каждого кадра.
+
+Чтобы сделать движение плавнее, добавьте больше кадров. Нарисуйте столько кадров, сколько нужно для завершения анимации."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Press the play button to watch your animation,"Нажмите кнопку воспроизведения, чтобы посмотреть анимацию"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Once you’ve finished drawing, you can play your animation to check the motion.
+ 
+Check how it looks, then make any adjustments you want.","Закончив рисовать, воспроизведите анимацию, чтобы проверить движение.
+
+Посмотрите результат и при необходимости внесите изменения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Text color,Цвет текста
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Edge thickness,Толщина края
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Alignment,Выравнивание
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Text direction,Направление текста
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Line space,Межстрочный интервал
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Character spacing,Межсимвольный интервал
+742DEA58-ED6B-4402-BC11-20DFC6D08040,120 secs,120 сек.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,180 secs,180 сек.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,300 secs,300 сек.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Do you want to reset the selected tool to the default settings?,Сбросить выбранный инструмент к настройкам по умолчанию?
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You can change the number of handles for transformation.,Можно изменить количество маркеров трансформации.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Export with a transparent background,Экспорт с прозрачным фоном
+742DEA58-ED6B-4402-BC11-20DFC6D08040,How to export images without a white background,Как экспортировать изображения без белого фона
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"In this tutorial, we’ll learn two ways to save your artwork with a transparent background.",В этом уроке мы изучим два способа сохранения рисунка с прозрачным фоном.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap the paper layer,Нажмите на слой бумаги
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The paper layer is filled with white as the base of the image.
+Let’s try hiding the paper layer.","Слой бумаги заполнен белым цветом и служит основой изображения.
+Попробуем скрыть слой бумаги."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Hide Layer”,Нажмите «Скрыть слой»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"When you hide the paper layer, the white background disappears and becomes transparent.
+To bring back the white background, simply show the paper layer again.","Если скрыть слой бумаги, белый фон исчезнет и станет прозрачным.
+Чтобы вернуть белый фон, снова покажите слой бумаги."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,The checkerboard pattern indicates transparency.,Шахматный узор обозначает прозрачность.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"The background becomes a white and grey checkerboard pattern.
+ 
+This indicates the transparent parts of the canvas. You can also use this to check for missed areas in your drawing.","Фон станет бело-серым шахматным узором.
+
+Он обозначает прозрачные области холста. Так можно также проверить, не остались ли в рисунке пропущенные места."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap the top left menu,Нажмите меню в левом верхнем углу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Once you’ve finished your drawing,
+let’s export it.","Закончив рисунок,
+ экспортируем его."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Export image”,Нажмите «Экспорт изображения»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,This setting lets you export it with a transparent background.,Эта настройка позволяет экспортировать изображение с прозрачным фоном.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Save to device”,Нажмите «Сохранить на устройство»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Select a location to save your image.
+ 
+If you want to share it directly to another service, use the “Share” command.","Выберите место сохранения изображения.
+
+Чтобы отправить его непосредственно в другой сервис, используйте команду «Поделиться»."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Export in PNG format to keep the transparency.
+If you save as JPEG, transparent areas will be exported as white.","Экспортируйте в формате PNG, чтобы сохранить прозрачность.
+При сохранении в JPEG прозрачные области станут белыми."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Export by sharing,Экспорт через отправку
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Share” to launch the screen for saving and sharing your image.,"Нажмите «Поделиться», чтобы открыть экран сохранения и отправки изображения."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap “Save image”,Нажмите «Сохранить изображение»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Tap “Save image” to save your image to the photo gallery on your device.
+ 
+If you want to share it directly to another service, tap the icon in the bar.","Нажмите «Сохранить изображение», чтобы сохранить изображение в фотогалерею устройства.
+
+Чтобы отправить его непосредственно в другой сервис, нажмите соответствующий значок на панели."
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Check your image in the Photos app,Проверьте изображение в приложении «Фото»
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"You can check your exported image in the photo gallery app.
+ 
+Transparent images are perfect for using as stickers on top of other images!","Экспортированное изображение можно найти в приложении фотогалереи.
+
+Прозрачные изображения отлично подходят для стикеров поверх других изображений!"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Export by saving,Экспорт через сохранение
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tap to quick-save your image.,Нажмите для быстрого сохранения изображения.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Find official tutorials to learn the basics,Официальные уроки для изучения основ
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Learn through videos,Обучение по видео
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Follow along with interactive tutorials,Интерактивные уроки
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Learn the basics in the app,Изучите основы в приложении
+742DEA58-ED6B-4402-BC11-20DFC6D08040,You can use this after purchasing a license.,Эта функция доступна после приобретения лицензии.
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search tutorials by category,Поиск уроков по категории
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Portraits, character designs, and fanart","Портреты, дизайн персонажей и фан-арт"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Character art,Рисование персонажей
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Realistic watercolor, oil paint, and gouache","Реалистичная акварель, масло и гуашь"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Traditional painting,Традиционная живопись
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Animated illustrations,Анимированные иллюстрации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"Manga, webtoons, and graphic novels","Манга, вебтуны и графические романы"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Comics,Комиксы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Concept art,Концепт-арт
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Landscapes & backgrounds,Пейзажи и фоны
+742DEA58-ED6B-4402-BC11-20DFC6D08040,For print and asset creation,Для печати и создания ресурсов
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Design,Дизайн
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Search tutorials by feature,Поиск уроков по функции
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Customize your brush strokes,Настройка штрихов кисти
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Line effects,Эффекты линий
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Offset touch input,Смещение сенсорного ввода
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Layer features,Функции слоёв
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Clipping layers,Обтравочные слои
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Border effects,Эффекты границы
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tools for drawing people,Инструменты для рисования людей
+742DEA58-ED6B-4402-BC11-20DFC6D08040,3D drawing figures,3D-фигуры для рисования
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjust & Transform,Коррекция и трансформация
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Selection tools,Инструменты выделения
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Time-saving tools,Инструменты для экономии времени
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Fill in colors,Заливка цветом
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Corrections & Effects,Коррекция и эффекты
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Animation tools,Инструменты анимации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Simple animation,Простая анимация
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Share your artwork,Делитесь своими работами
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Export images,Экспорт изображений
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All you need for digital art,Всё необходимое для цифрового искусства
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Essential Features,Основные функции
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Tips for easier creating,Советы для удобного творчества
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add color to your drawings,Добавьте цвет своим рисункам
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Thousands of materials to add to your creativity,Тысячи материалов для вашего творчества
+742DEA58-ED6B-4402-BC11-20DFC6D08040,How to use assets,Как использовать материалы ASSETS
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Discover your perfect brush,Найдите идеальную кисть
+742DEA58-ED6B-4402-BC11-20DFC6D08040,How to customize brush tools,Как настраивать инструменты кисти
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Posing made easier,Создавайте позы проще
+742DEA58-ED6B-4402-BC11-20DFC6D08040,How to use 3D drawing figures,Как использовать 3D-фигуры для рисования
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Paint and color freely,Свободно рисуйте и раскрашивайте
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Choose and paint with colors,Выбирайте цвета и рисуйте
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Adjustment tools for quick fixes,Инструменты для быстрой коррекции
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Add titles and dialog!,Добавьте заголовки и диалоги!
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Learn how to add and edit text,Научитесь добавлять и редактировать текст
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Show off your finished artwork and timelapse,Покажите готовую работу и таймлапс
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Save and share your art,Сохраняйте свои работы и делитесь ими
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Set up the app in your preferred way,Настройте приложение по своему вкусу
+742DEA58-ED6B-4402-BC11-20DFC6D08040,All about canvas settings and modes,Всё о настройках и режимах холста
+742DEA58-ED6B-4402-BC11-20DFC6D08040,Make your drawings move!,Оживите свои рисунки!
+742DEA58-ED6B-4402-BC11-20DFC6D08040,How to use animation features,Как пользоваться функциями анимации
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"These Command Bar Settings include a user-made tool.
+When loading this workspace material in another environment, some tool settings may not be applied.
+","Эти настройки панели команд включают пользовательский инструмент.
+При загрузке этого материала рабочей области в другой среде некоторые настройки инструментов могут не примениться.
+"
+742DEA58-ED6B-4402-BC11-20DFC6D08040,"These command bar settings include tools with default settings.
+This workspace may not work correctly in environments where the tool configurations have been changed.
+","Эти настройки панели команд включают инструменты с настройками по умолчанию.
+Рабочая область может работать некорректно в средах с изменённой конфигурацией инструментов.
+"
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,You cannot use a colon in material catalog names.,Нельзя использовать двоеточие в названиях каталогов материалов.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,All,Все
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Copy storage usage,Скопировать сведения об использовании хранилища
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Checking storage usage,Проверка использования хранилища
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Copied storage usage information,Сведения об использовании хранилища скопированы
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Texture,Текстура
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Other,Прочее
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Please switch to the Text tool to edit this layer.,Для редактирования этого слоя переключитесь на инструмент «Текст».
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Brush,Кисть
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Select the style of watercolor edge,Выберите стиль акварельного края
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Vivid,Яркий
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Change opacity of line edge,Изменить непрозрачность края линии
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Adjust how much the edge color changes,Настройте степень изменения цвета края
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Vividness,Насыщенность
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Adjust how vivid the edge effect is,Настройте выраженность эффекта края
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Make this tool snap to rulers,Привязать этот инструмент к линейкам
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Material,Материал
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Decoration,Украшение
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Download,Загрузки
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Restoring canvas...,Восстановление холста...
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Balloon,Выноска
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Background,Фон
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Gradient,Градиент
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Exclude balloon layers,Исключить слои речевых облаков
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Saving recovery information. Recovery settings can be adjusted in Preferences.,Сохранение данных восстановления. Параметры восстановления можно изменить в настройках.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Saving recovery information ...,Сохранение данных восстановления ...
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Close without selecting a material?,Закрыть без выбора материала?
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Edit 3D hand model,Редактировать 3D-модель кисти руки
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Index when using unique tool cursor,Номер при использовании особого курсора инструмента
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Tone,Тон
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Pose,Поза
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Pose sequence,Последовательность поз
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Apply to animation folder,Применить к папке анимации
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Show neck,Показать шею
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Show guides,Показать направляющие
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Register shape as material,Зарегистрировать форму как материал
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Initial pose / Register material,Исходная поза / Зарегистрировать материал
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Flip left/right,Отразить слева направо
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Hand mixer,Смешивание форм кисти руки
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Adjust parts,Настроить части
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Show hand details,Показать детали кисти руки
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Show wrist,Показать запястье
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Panorama,Небесная сфера
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Character,Персонаж
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Hair,Волосы
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Face,Лицо
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Body,Тело
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Batch export textures,Пакетный экспорт текстур
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Material set,Набор материалов
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Material list,Список материалов
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Set the size of the brush.
+You can also link the brush size to pen dynamics such as pen pressure by selecting the Dynamics button to the right.","Задайте размер кисти.
+Размер кисти также можно связать с динамикой пера, например с нажимом, нажав кнопку «Динамика» справа."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Set the thickness of the brush tip.
+You can also link the thickness to pen dynamics such as pen pressure by selecting the Dynamics button to the right.","Задайте толщину кончика кисти.
+Толщину также можно связать с динамикой пера, например с нажимом, нажав кнопку «Динамика» справа."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Turn on Watercolor edge to add an edge to your brush strokes. Combine this with textures for a watercolor effect.,"Включите акварельный край, чтобы добавить обводку к штрихам кисти. Сочетайте его с текстурами для эффекта акварели."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Choose the style of the watercolor edge.
+Vivid changes the density, brightness, and saturation to emphasize line contrast and make the edges sharper. Standard is the same style as Version 5.0 and earlier, changing the density and brightness along the border with transparent pixels. Blur can only be applied to Standard.","Выберите стиль акварельного края.
+Яркий изменяет плотность, яркость и насыщенность, усиливая контраст линии и делая края более чёткими. Стандартный соответствует стилю версии 5.0 и ранее: меняет плотность и яркость по границе с прозрачными пикселями. Размытие доступно только для стандартного стиля."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Set the opacity of the edge. 
+The larger the value, the more visible the edge appears.","Задайте непрозрачность края.
+Чем выше значение, тем заметнее край."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Adjust how much the edge color changes.
+When the value is higher, the contrast of the edge will be higher.","Настройте степень изменения цвета края.
+Чем выше значение, тем контрастнее край."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Adjust how vivid the edge effect is. 
+The larger the value, the brighter and more vivid the edge appears.","Настройте насыщенность эффекта края.
+Чем выше значение, тем ярче и насыщеннее край."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Blur the watercolor edge to create a softer effect. 
+This setting is only available when the Style is set to Standard and “Process after brush stroke” is turned on.","Размойте акварельный край для создания более мягкого эффекта.
+Этот параметр доступен только при выборе стандартного стиля и включении обработки после штриха кисти."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"When this setting is on, you can snap to rulers, special rulers, and the canvas grid when drawing, according to the settings in the View menu > Snap. This does not apply to tools that have this setting turned off.","При включении параметра во время рисования действует привязка к линейкам, специальным линейкам и сетке холста согласно настройкам меню «Вид > Привязка». Это не относится к инструментам, для которых параметр отключён."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"This setting changes how the Velocity is calculated when used as an input for tool dynamics. When turned on, the change caused by the speed of the pen will be consistent across different devices. When turned off, velocity will be calculated as in previous versions.",Этот параметр изменяет расчёт скорости при использовании её в качестве входного параметра динамики инструмента. При включении изменения от скорости пера будут одинаковыми на разных устройствах. При отключении скорость рассчитывается как в предыдущих версиях.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Change brush shape of current tool.,Изменить форму кисти текущего инструмента.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Save the current brush shape as a preset. 
+Once saved as a preset, you can use it for other tools.","Сохраните текущую форму кисти как предустановку.
+Её можно использовать с другими инструментами."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Moves the start points of the grid and ruler bar (shown using the View menu). This tool does not move layers.,"Перемещает начальные точки сетки и линейки, отображаемых через меню «Вид». Инструмент не перемещает слои."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"When this setting is on, you can align and snap to objects when dragging objects or handles, according to the settings in the View menu > Snap. When this setting is turned off, the tool will not snap to other objects.",При включении параметра объекты и маркеры при перетаскивании выравниваются и привязываются к другим объектам согласно настройкам меню «Вид > Привязка». При отключении привязка к другим объектам не действует.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"When this option is turned on, the lines will be created with extra control points for adjusting the curve. After making the lines, tap with the Object tool to adjust the curve.
+If you want straight lines, leave this box unchecked.","При включении параметра линии будут создаваться с дополнительными контрольными точками для настройки кривой. После создания линий нажмите на них инструментом «Объект», чтобы настроить кривую.
+Для прямых линий оставьте флажок снятым."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Select whether changes to the Tool Settings palette apply to new text or selected text. When set to “New only”, changes in the Tool Settings will not affect any selected text. When set to “Selected text”, the properties will apply to new and selected text.
+
+","Выберите, применять ли изменения палитры настроек инструмента к новому или выделенному тексту. При выборе «Только новый» изменения не влияют на выделенный текст. При выборе «Выделенный текст» свойства применяются к новому и выделенному тексту.
+
+"
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"When this setting is turned off, the tool will not snap to symmetrical rulers even when snapping is enabled.","При отключении параметра инструмент не привязывается к симметричным линейкам, даже если привязка включена."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Creates a new animation folder of cels with selected poses from the sequence. The pose data is rasterized. You can only use this on projects with a timeline.,Создаёт новую папку анимации с кадрами выбранных поз из последовательности. Данные поз растеризуются. Функция доступна только в проектах с временной шкалой.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"When turned on, the neck will be shown attached to the head model. We recommend turning this off when attaching a head model to a full body model.",При включении шея будет отображаться вместе с моделью головы. Рекомендуется отключить параметр при присоединении головы к модели всего тела.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Turn this on to display guide lines for parts of the head model.,"Включите, чтобы показать направляющие для частей модели головы."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Save the current 3D hand shape as a material,Сохранить текущую форму 3D-кисти руки как материал
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Use “Initial pose” to reset to the basic pose. Use “Register material” to save the current hand pose to the Material palette.,"Используйте «Исходная поза» для возврата к базовой позе. Используйте «Зарегистрировать материал», чтобы сохранить текущую позу кисти руки на палитре материалов."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Flip the 3D hand model from left to right or vice versa.,Отразить 3D-модель левой кисти руки в правую или наоборот.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,You can change the base appearance of the hand model.,Можно изменять базовый вид модели кисти руки.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"After selected a hand base, use the sliders to adjust the appearance.",После выбора базовой формы кисти руки используйте ползунки для настройки её вида.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Turn this on to display the texture of the 3D hand model.,Включите для отображения текстуры 3D-модели кисти руки.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"When turned on, the wrist will be shown attached to the hand model. We recommend turning this off when attaching a hand model to a full body model.",При включении запястье будет отображаться вместе с моделью кисти руки. Рекомендуется отключить этот параметр при присоединении кисти к модели всего тела.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Rotates the direction of the directional light so that its apparent direction remains unchanged when the camera is rotated.,"Поворачивает направленный свет так, чтобы его видимое направление не менялось при повороте камеры."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Set the fog type. 
+Depth fog becomes thicker evenly according to the distance from the screen. 
+Distance fog becomes thicker spherically according to the distance from the camera.
+The density of Depth fog depends on the distance from the ground plane. You can use the direction setting to determine whether the fog is thicker from above or from below.","Задайте тип тумана.
+Туман по глубине равномерно сгущается по мере удаления от экрана.
+Туман по расстоянию сгущается сферически по мере удаления от камеры.
+Плотность тумана по глубине зависит от расстояния до плоскости земли. Параметр направления определяет, где туман гуще: сверху или снизу."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Set whether the fog appears from above or below,"Выберите, откуда появляется туман: сверху или снизу"
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Export all textures of the 3D character as image files. For expression textures, only the default expression will be exported.",Экспортировать все текстуры 3D-персонажа в виде изображений. Для текстур выражений лица экспортируется только выражение по умолчанию.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Selects the material set to apply to the selected 3D object.
+The buttons below the list allow you to duplicate, reset, delete, or edit the name and image of a set.","Выбирает набор материалов для применения к выделенному 3D-объекту.
+Кнопки под списком позволяют дублировать, сбросить, удалить набор или изменить его название и изображение."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Displays a list of materials included in the selected material set.
+You can edit properties such as color, surface finish, and textures using the Edit button for each material.
+Use “Select from canvas”, to select a material from a 3D object on the canvas.","Отображает список материалов, входящих в выбранный набор.
+Кнопка редактирования у каждого материала позволяет менять цвет, отделку поверхности и текстуры.
+Используйте «Выбрать на холсте», чтобы выбрать материал 3D-объекта на холсте."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,"Choose from preset options for the 3D object, such as the location of interior elements. If the object has moveable parts, you can use the slider to move them.","Выберите предустановки 3D-объекта, например расположение элементов интерьера. Если объект содержит подвижные части, их можно перемещать ползунком."
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Export all textures of the 3D object to separate files.,Экспортировать все текстуры 3D-объекта в отдельные файлы.
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Parallel line,Параллельные линии
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Cut,Вырезать
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Paste,Вставить
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Select,Выбрать
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Select all,Выбрать всё
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Make this tool snap to symmetrical rulers,Привязать этот инструмент к симметричным линейкам
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Hand,Рука
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"There is no cloud data for this item. 
+It may have been deleted on another device. 
+
+
+Do you want to run a recovery process to keep this data? ","Для этого элемента нет данных в облаке.
+Возможно, они были удалены на другом устройстве.
+
+
+Запустить восстановление для сохранения данных?"
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"This cloud data does not exist.
+It may have been deleted on another device. 
+Open the data and carry out the recovery process.","Эти облачные данные отсутствуют.
+Возможно, они были удалены на другом устройстве.
+Откройте данные и выполните восстановление."
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"Unable to open file. It may have been moved, deleted, or renamed. 
+Use “Browse files” to search for the original file.","Не удалось открыть файл. Возможно, он был перемещён, удалён или переименован.
+Используйте «Обзор файлов», чтобы найти исходный файл."
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"Unable to open file. It may have been moved, deleted, or renamed. 
+Would you like to delete it from the list of projects?","Не удалось открыть файл. Возможно, он был перемещён, удалён или переименован.
+Удалить его из списка проектов?"
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Browse files,Обзор файлов
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,More information,Подробнее
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Delete file,Удалить файл
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,The size is over %dGB.,Размер превышает %d ГБ.
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,The maximum upload size is %dGB.,Максимальный размер загрузки — %d ГБ.
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"Failed to load changes to “%s”. 
+Please try again by selecting “Sync all pages now” in the Page Manager.","Не удалось загрузить изменения в «%s».
+Повторите попытку, выбрав «Синхронизировать все страницы сейчас» в диспетчере страниц."
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"%s
+Error code = %d","%s
+Код ошибки = %d"
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,"%s
+Error = %s","%s
+Ошибка = %s"
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Display within folders,Отображать содержимое папок
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Materials (including subfolder contents),Материалы (включая содержимое вложенных папок)
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Subfolders and materials,Вложенные папки и материалы
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Change Order/Move,Изменить порядок / переместить
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Drag,Перетаскивание
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Ctrl + Drag,Ctrl + перетаскивание
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Command + Drag,Command + перетаскивание
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Long press,Длительное нажатие
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Download,Загрузки
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Failed to retrieve data for “%s” from the cloud. Please check the connectivity of your device.,Не удалось получить данные «%s» из облака. Проверьте подключение устройства к сети.
+DD705E0D-FB6F-4DFE-9887-305FD87766AE,Failed to upload the file “%s”. Please check the connectivity of your device.,Не удалось загрузить файл «%s». Проверьте подключение устройства к сети.
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Show properties window of selected works,Показать окно свойств выбранных работ
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,"The selected %d items will be moved to the Recycle Bin/Trash of your computer.
+If the files are saved to external storage, the files will be deleted without being moved to the Recycle Bin.
+This operation cannot be undone.","Выбранные элементы (%d) будут перемещены в корзину компьютера.
+Если файлы находятся на внешнем накопителе, они будут удалены без перемещения в корзину.
+Эту операцию нельзя отменить."
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,"Delete selected %d files from this device.
+This operation cannot be undone. ","Удалить выбранные файлы (%d) с этого устройства.
+Эту операцию нельзя отменить."
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,"%d items could not be found and will be deleted from this list.
+ This operation does not affect the actual files.","Элементы (%d) не найдены и будут удалены из списка.
+ Эта операция не затрагивает сами файлы."
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Cancel,Отмена
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Delete file,Удалить файл
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Folder,Папка
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Material Folder,Папка материалов
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Clear search filters,Очистить фильтры поиска
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Get materials from Assets,Получить материалы из ASSETS
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Recently used materials will appear here,Здесь будут отображаться недавно использованные материалы
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,No subfolder found.,Вложенные папки не найдены.
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,To parent folder,В родительскую папку
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Go to %s,Перейти к %s
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Frequency,Частота
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Show properties window of selected materials,Показать окно свойств выбранных материалов
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Shows recently used materials,Показывает недавно использованные материалы
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Search materials,Поиск материалов
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,"”%s” is used in the following brush shape preset. 
+Do you want to delete the material?","«%s» используется в следующей предустановке формы кисти.
+Удалить материал?"
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,"The following materials could not be deleted.
+They may be open in another application.","Не удалось удалить следующие материалы.
+Возможно, они открыты в другом приложении."
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,"Some materials could not be deleted.
+They may be open in another application.","Не удалось удалить некоторые материалы.
+Возможно, они открыты в другом приложении."
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Searching for tools that use this material...(Cancel to delete without searching),"Поиск инструментов, использующих этот материал... (Отмена для удаления без поиска)"
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Importing a selected folder that has not been imported.,"Импорт выбранной папки, которая ещё не была импортирована."
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,You cannot delete unnamed folders. Please name the folder and try again.,Нельзя удалить папки без названия. Назовите папку и повторите попытку.
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,You cannot delete materials from unnamed folders. Please name the folder and try again.,Нельзя удалить материалы из папок без названия. Назовите папку и повторите попытку.
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,3D hand model,3D-модель кисти руки
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Material name,Название материала
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Material catalog name,Название каталога материалов
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,User tags,Пользовательские теги
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Search subfolders,Поиск во вложенных папках
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Show search filters,Показать фильтры поиска
+7F9F9530-3EF0-4be4-8E6B-1C3BF59C3754,Lock as top pin,Закрепить сверху
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Texture,Текстура
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"The current surface finish cannot be converted exactly, so it will be converted to a close approximation.","Текущую отделку поверхности невозможно точно преобразовать, поэтому будет использован близкий вариант."
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Character,Персонаж
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Rugged,Грубая
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Slender,Тонкая
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Cartoon,Мультяшная
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Boney,Костлявая
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Plump,Полная
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Delicate,Изящная
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Limit hand mixer,Ограничить смешивание форм кисти руки
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Limit the hand mixer so the model does not distort,"Ограничить смешивание форм, чтобы модель кисти руки не искажалась"
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Reset the hand mixer to the basic hand,Сбросить смешивание к базовой форме кисти руки
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,All fingers,Все пальцы
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Thumb,Большой палец
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Index finger,Указательный палец
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Middle finger,Средний палец
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Ring finger,Безымянный палец
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Pinky finger,Мизинец
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Palm,Ладонь
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Wrist,Запястье
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Finger length,Длина пальца
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Finger thickness,Толщина пальца
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Fingertip taper,Сужение кончика пальца
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Nail length,Длина ногтя
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Nail width,Ширина ногтя
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Nail shape,Форма ногтя
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Palm width,Ширина ладони
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Palm height,Длина ладони
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Palm thickness,Толщина ладони
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Hand veins,Вены кисти руки
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Vein prominence,Выраженность вен
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Show wristbone,Показать кость запястья
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Wrist width,Ширина запястья
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Reset selected parameters,Сбросить выбранные параметры
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Head,Голова
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Show,Показать
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"You cannot draw on this texture.
+Please switch to the Object tool and select one of the following types of 3D data.
+・ 3D primitive
+・ 3D drawing figure (Ver.2)
+・ 3D object
+・ 3D character
+・ 3D head model","Нельзя рисовать на этой текстуре.
+Переключитесь на инструмент «Объект» и выберите один из следующих типов 3D-данных.
+・ 3D-примитив
+・ 3D-фигура для рисования (вер. 2)
+・ 3D-объект
+・ 3D-персонаж
+・ 3D-модель головы"
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"You cannot draw on the selected 3D primitive.
+Please switch to the Object tool, and in the Advanced Tool Settings palette’s Texture Settings tab, set the position to 0 and the scale ratio to 100.","Нельзя рисовать на выбранном 3D-примитиве.
+Переключитесь на инструмент «Объект» и на вкладке настроек текстуры в палитре расширенных настроек инструмента задайте позицию 0 и масштаб 100."
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"You cannot draw on this texture.
+Please switch to the Object tool, and in the Advanced Tool Settings palette’s Preferences tab, open the Rendering Settings and turn on “Use texture”.","Нельзя рисовать на этой текстуре.
+Переключитесь на инструмент «Объект», откройте настройки рендеринга на вкладке параметров в палитре расширенных настроек инструмента и включите «Использовать текстуру»."
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"You cannot draw on this texture.
+Please switch to the Object tool and check the layer visibility and layer lock settings.","Нельзя рисовать на этой текстуре.
+Переключитесь на инструмент «Объект» и проверьте видимость и блокировку слоёв."
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"You cannot draw on this texture.
+The UV map of this object is not set up correctly.","Нельзя рисовать на этой текстуре.
+UV-развёртка объекта настроена неверно."
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,"You cannot draw on this texture.
+The selected object does not have an editable texture.","Нельзя рисовать на этой текстуре.
+У выбранного объекта нет редактируемой текстуры."
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Mark as Key Drawing  (○),Отметить как ключевой рисунок  (○)
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Mark as Breakdown Drawing (△),Отметить как промежуточный рисунок (△)
+5634F3A9-5D0B-4f87-8BC1-DAB1F89966C3,Unmark,Снять отметку
+6FFACA71-426A-4685-9014-D84E4FEC117B,"This license has reached the maximum number of deactivations, so it cannot be activated on this device.","Достигнуто максимальное число деактиваций этой лицензии, поэтому её нельзя активировать на этом устройстве."
+6FFACA71-426A-4685-9014-D84E4FEC117B,"Draw and create with
+Clip Studio Paint","Рисуйте и творите в
+Clip Studio Paint"
+6FFACA71-426A-4685-9014-D84E4FEC117B,"Some features are limited in the current mode.
+In doodle mode, you cannot save or export your project.
+Tap “Try for free” to use up to 30 hours free per month without limited features.","Некоторые функции ограничены в текущем режиме.
+В режиме набросков нельзя сохранять или экспортировать проекты.
+Нажмите «Попробовать бесплатно», чтобы пользоваться всеми функциями до 30 часов в месяц бесплатно."
+6FFACA71-426A-4685-9014-D84E4FEC117B,Loading plan details,Загрузка сведений о тарифе
+6FFACA71-426A-4685-9014-D84E4FEC117B,More information,Подробнее
+6FFACA71-426A-4685-9014-D84E4FEC117B,Continue offline,Продолжить без подключения к сети
+6FFACA71-426A-4685-9014-D84E4FEC117B,Download,Загрузки
+B4E918F2-1A08-4669-82AB-00CDC8C0DD7E,Alignment,Выравнивание
+B4E918F2-1A08-4669-82AB-00CDC8C0DD7E,Material,Материал
+B4E918F2-1A08-4669-82AB-00CDC8C0DD7E,Pose,Поза
+B4E918F2-1A08-4669-82AB-00CDC8C0DD7E,Head,Голова
+B4E918F2-1A08-4669-82AB-00CDC8C0DD7E,Face,Лицо
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Body,Тело
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Background,Фон
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Hair,Волосы
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Face,Лицо
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Motion,Движение
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Pose,Поза
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Material,Материал
+0A24C606-7FC7-4694-930C-9ED7407B9A18,Small object,Мелкий предмет
+DE958EF5-49B5-486A-9AC0-274F63076976,All supported formats|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.wav;*.mp3;*.ogg;*.avi|3D data (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Image (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Audio (*.wav;*.mp3;*.ogg)|*.wav;*.mp3;*.ogg|Video (*.avi)|*.avi,Все поддерживаемые форматы|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.wav;*.mp3;*.ogg;*.avi|3D-данные (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Изображение (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Аудио (*.wav;*.mp3;*.ogg)|*.wav;*.mp3;*.ogg|Видео (*.avi)|*.avi
+DE958EF5-49B5-486A-9AC0-274F63076976,All supported formats|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.wav;*.mp3;*.ogg;*.avi;*.mov;*.mp4|3D data (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Image (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Audio (*.wav;*.mp3;*.ogg)|*.wav;*.mp3;*.ogg|Video (*.avi;*.mov;*.mp4)|*.avi;*.mov;*.mp4,Все поддерживаемые форматы|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.wav;*.mp3;*.ogg;*.avi;*.mov;*.mp4|3D-данные (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Изображение (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Аудио (*.wav;*.mp3;*.ogg)|*.wav;*.mp3;*.ogg|Видео (*.avi;*.mov;*.mp4)|*.avi;*.mov;*.mp4
+DE958EF5-49B5-486A-9AC0-274F63076976,All supported formats|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.wav;*.mp3;*.ogg;*.mov;*.mp4|3D data (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Image (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Audio (*.wav;*.mp3;*.ogg)|*.wav;*.mp3;*.ogg|Video (*.mov;*.mp4)|*.mov;*.mp4,Все поддерживаемые форматы|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.wav;*.mp3;*.ogg;*.mov;*.mp4|3D-данные (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Изображение (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Аудио (*.wav;*.mp3;*.ogg)|*.wav;*.mp3;*.ogg|Видео (*.mov;*.mp4)|*.mov;*.mp4
+DE958EF5-49B5-486A-9AC0-274F63076976,All supported formats|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.avi|3D data (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Image (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Video (*.avi)|*.avi,Все поддерживаемые форматы|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.avi|3D-данные (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Изображение (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Видео (*.avi)|*.avi
+DE958EF5-49B5-486A-9AC0-274F63076976,All supported formats|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.avi;*.mov;*.mp4|3D data (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Image (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Video (*.avi;*.mov;*.mp4)|*.avi;*.mov;*.mp4,Все поддерживаемые форматы|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.avi;*.mov;*.mp4|3D-данные (*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.stl|Изображение (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Видео (*.avi;*.mov;*.mp4)|*.avi;*.mov;*.mp4
+DE958EF5-49B5-486A-9AC0-274F63076976,All supported formats |*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.mov;*.mp4|3D data(*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm|Image (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Video (*.mov;*.mp4)|*.mov;*.mp4,Все поддерживаемые форматы |*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb;*.mov;*.mp4|3D-данные(*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm)|*.cs3c;*.cs3o;*.cs3s;*.fbx;*.lwo;*.lws;*.obj;*.gltf;*.glb;*.vrm|Изображение (*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb)|;*.clip;*.bmp;*.jpg;*.jpeg;*.png;*.tif;*.tiff;*.tga;*.webp;*.psd;*.psb|Видео (*.mov;*.mp4)|*.mov;*.mp4
+DE958EF5-49B5-486A-9AC0-274F63076976,"Failed to import some files. This may be due to the following:
+
+・The file was in an unsupported format.
+・The process was cancelled from the “Import 3D File” dialog.","Не удалось импортировать некоторые файлы. Возможные причины:
+
+・Неподдерживаемый формат файла.
+・Операция отменена в диалоге «Импорт 3D-файла»."
+5B080EAF-68DA-4CA4-9ABF-77DDD13ACBFE,Manage files,Управление файлами
+5B080EAF-68DA-4CA4-9ABF-77DDD13ACBFE,"Failed to process the file because there is no Documents folder in the Internal Storage of the device. 
+Please create a Documents folder directly under Internal Storage in the file manager app and try again.","Не удалось обработать файл: во внутренней памяти устройства нет папки Documents.
+Создайте папку Documents непосредственно во внутренней памяти с помощью файлового менеджера и повторите попытку."
+D6B9C91F-A4A6-49ed-91D0-622FD6F76045,Camera,Камера
+D6B9C91F-A4A6-49ed-91D0-622FD6F76045,Panorama,Небесная сфера
+D6B9C91F-A4A6-49ed-91D0-622FD6F76045,3D hand model,3D-модель кисти руки
+D6B9C91F-A4A6-49ed-91D0-622FD6F76045,3D hand model (left),3D-модель левой кисти руки
+D6B9C91F-A4A6-49ed-91D0-622FD6F76045,3D hand model (right),3D-модель правой кисти руки
+B7DCE242-4C4F-44DE-8F05-BD4CCE9A4557,"This file can be imported with realistic rendering.
+Please select how to import the texture for this file.","Этот файл можно импортировать с реалистичным рендерингом.
+Выберите способ импорта текстуры файла."
+B7DCE242-4C4F-44DE-8F05-BD4CCE9A4557,"You cannot edit this 3D layer in Version 4.1.4 or earlier.
+
+To enable rendering, go to Advanced Tool Settings > Light Source 
+and turn on “Apply light source”.","Этот 3D-слой невозможно редактировать в версии 4.1.4 или более ранней.
+
+Для включения рендеринга откройте расширенные настройки инструмента > «Источник света»
+и включите «Применить источник света»."
+B7DCE242-4C4F-44DE-8F05-BD4CCE9A4557,Basic,Основное
+3D51C869-1035-4A35-BF52-CBA0874A3365,Body,Тело
+3D51C869-1035-4A35-BF52-CBA0874A3365,Face,Лицо
+3D51C869-1035-4A35-BF52-CBA0874A3365,Hair,Волосы
+3D51C869-1035-4A35-BF52-CBA0874A3365,Pose,Поза
+3D51C869-1035-4A35-BF52-CBA0874A3365,Material,Материал
+3D51C869-1035-4A35-BF52-CBA0874A3365,Alignment,Выравнивание
+9D97267F-B378-42D6-9DD6-D096539F28A7,Camera,Камера
+E79C2AC5-BC3F-4838-9E87-F49B629F84B5,Cannot convert into a vector layer because the number of colors used in the image exceeds %d.,"Невозможно преобразовать в векторный слой, поскольку количество цветов в изображении превышает %d."
