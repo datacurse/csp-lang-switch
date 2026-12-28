@@ -579,7 +579,8 @@ def _worksheet_for_version(rec: dict) -> Path | None:
         trans = _translations_by_source(rec)
         # Locale-copy keys (JP/CN blocks) are dropped so `apply` leaves them
         # at stock text -- see NEVER_TRANSLATE.
-        rows = _drop_protected(rec, _read_rows(tmp))
+        exported = _read_rows(tmp)
+        rows = _drop_protected(rec, exported)
         for r in rows:
             new = trans.get(_lf(r["source"]))
             if new is None:
@@ -588,6 +589,27 @@ def _worksheet_for_version(rec: dict) -> Path | None:
         rows = _append_block6_tree_rows(rec, rows, trans)
         _apply_worksheet_key_overrides(rec, rows)
         if active_version() == "5.2.0":
+            # Exact 5.2.0 UI-only exceptions to the material name guard.
+            # Never lift the guard for an entire source term or locale tree.
+            keyed = ROOT / "translation" / "versions" / "5.2.0-keyed-ui.csv"
+            if keyed.is_file():
+                available = {row["key"]: row for row in exported}
+                by_key = {row["key"]: row for row in rows}
+                seen = set()
+                for fix in _read_rows(keyed):
+                    if fix["guid"].lower() != rec["guid"].lower():
+                        continue
+                    key = fix["key"]
+                    row = available.get(key)
+                    if (key in seen or not row or row["source"] != fix["source"]
+                            or not fix["target"] or key.startswith(_protected_prefixes(rec))
+                            or rec.get("short") == "7F9F9530"):
+                        raise ValueError(f"Invalid keyed UI override: {rec['guid']} {key}")
+                    seen.add(key)
+                    if key not in by_key:
+                        by_key[key] = dict(row)
+                        rows.append(by_key[key])
+                    by_key[key]["target"] = fix["target"]
             # URLs and printf-style parameters are program data, not prose.
             # Check the final row after legacy key overrides, not only the overlay.
             markers = re.compile(r"%(?:\d+\$)?[-+#0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(?:hh|ll|[hlLzjtI])?[diuoxXfFeEgGaAcspn%]|\^\d+|\$\$\$|\{\d+\}")
