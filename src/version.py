@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-SUPPORTED_VERSIONS: tuple[str, ...] = ("4.0.0", "4.2.0", "5.0.0", "5.0.2", "5.0.4")
+SUPPORTED_VERSIONS: tuple[str, ...] = ("4.0.0", "4.2.0", "5.0.0", "5.0.2", "5.0.4", "5.2.0")
 DEFAULT_VERSION = "5.0.0"
 ACTIVE_VERSION = DEFAULT_VERSION
 
@@ -47,6 +47,10 @@ VERSION_PROFILES: dict[str, dict[str, int | str | None]] = {
     "5.0.4": {
         "guard_size": 3489410,
         "guard_sha256": "2860f3d671fdf23a00f05bfebbe4177b71779572c3838c9af2a15f3d9630efb9",
+    },
+    "5.2.0": {
+        "guard_size": 3587407,
+        "guard_sha256": "c6c629605a8cc1e892f9fc30ff761a0504650136d32ea4645bb5d14a0e2e49ca",
     },
 }
 

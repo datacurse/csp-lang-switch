@@ -1,0 +1,21 @@
+{
+  "guard_guid": "742DEA58-ED6B-4402-BC11-20DFC6D08040",
+  "guard_sha256": "c6c629605a8cc1e892f9fc30ff761a0504650136d32ea4645bb5d14a0e2e49ca",
+  "resources": {
+    "742DEA58-ED6B-4402-BC11-20DFC6D08040": {
+      "before": "218d471227f2a356987b2f29c255337259ab9f28138e38c1422e95cbba6e79a3",
+      "after": "4808d053963337c0bf24c1ac4684e65b62f6d87740dc971098fa9585782aeac7",
+      "stock": "c6c629605a8cc1e892f9fc30ff761a0504650136d32ea4645bb5d14a0e2e49ca"
+    },
+    "E79C2AC5-BC3F-4838-9E87-F49B629F84B5": {
+      "before": "08f94e1aee742b0acb646bd0792a41079e68d7549ea2b27e486396427ba0e628",
+      "after": "abdf9ea85257e1b1a6d2e2ab3c53d9bef765303db4436dd80f1ea7a0f0b0b5f9",
+      "stock": "4ad39fc30cb811cbeda6d35ca2dc8a0a1e2b5167589296d1b9071f2a685236cd"
+    },
+    "D6B9C91F-A4A6-49ed-91D0-622FD6F76045": {
+      "before": "40ade5826a18e4717a5a10b7fc832d77c6880c5f2569af824e181584f28628f8",
+      "after": "ac514538910285235f1b3d767fec1d629c4ccc7ceb4ab70bb9f34ddf5d4f654a",
+      "stock": "08e27a772eb74df391dcc8c65f56fbf97a2ba58c9df679f51bc6e3dddd58cc72"
+    }
+  }
+}

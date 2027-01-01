@@ -42,3 +42,7 @@ MaterialFolderTag.mfta.backup
 Thumbs.db
 desktop.ini
 
+
+# Local patch journals, original vendor backups and profile data; never commit.
+launcher-backups/
+profile-fix-data/

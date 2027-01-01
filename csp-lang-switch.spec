@@ -23,7 +23,7 @@ block_cipher = None
 
 _ctk_datas, _ctk_binaries, _ctk_hidden = collect_all("customtkinter")
 
-SUPPORTED_VERSIONS = ("4.0.0", "4.2.0", "5.0.0", "5.0.2", "5.0.4")
+SUPPORTED_VERSIONS = ("4.0.0", "4.2.0", "5.0.0", "5.0.2", "5.0.4", "5.2.0")
 
 OFFICIAL_LANGS = {
     "japanese",
@@ -44,7 +44,7 @@ a = Analysis(
     ['src/lang.py'],
     pathex=['src'],
     binaries=_ctk_binaries,
-    datas=_ctk_datas,
+    datas=_ctk_datas + [("translation/tools.csv", "translation")],
     hiddenimports=[
         'install',
         'plugins',

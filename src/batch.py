@@ -55,7 +55,7 @@ import csp5            # noqa: F401  (kept for parity / future use)
 import repack
 import roundtrip
 import audit
-from version import LANGS_ROOT, ROOT, DEFAULT_VERSION, SUPPORTED_VERSIONS, set_active_version
+from version import LANGS_ROOT, ROOT, DEFAULT_VERSION, SUPPORTED_VERSIONS, set_active_version, active_version
 
 
 # ----------------------------------------------------------------------
@@ -72,7 +72,8 @@ DEFAULT_LANGUAGE = "russian"
 
 def configure_version(version: str) -> None:
     """Point batch paths at versions/<version>/langs/."""
-    global LANGS_ROOT, RESOURCE_DIR, REFERENCE_DIR
+    global LANGS_ROOT, RESOURCE_DIR, REFERENCE_DIR, _material_folder_source_cache
+    _material_folder_source_cache = None
     set_active_version(version)
     import version as ver
     LANGS_ROOT = ver.LANGS_ROOT
@@ -146,7 +147,8 @@ def _material_folder_sources() -> frozenset[str]:
     import csp5 as _csp5
     from repack import iter_records as _iter_records
 
-    for ver in SUPPORTED_VERSIONS:
+    versions = ((active_version(),) if active_version() == "5.2.0" else SUPPORTED_VERSIONS)
+    for ver in versions:
         stock = ROOT / "versions" / ver / "langs" / "english" / "ui" / MATERIAL_FOLDER_GUID
         if not stock.is_file():
             continue
@@ -174,7 +176,7 @@ def _is_protected(rec: dict, row: dict) -> bool:
     """True when this worksheet row must keep its English source."""
     if any(row["key"].startswith(p) for p in _protected_prefixes(rec)):
         return True
-    if row["key"] in MATERIAL_NAME_UI_KEYS:
+    if active_version() != "5.2.0" and row["key"] in MATERIAL_NAME_UI_KEYS:
         return False
     if rec.get("short") == "7F9F9530" and row["key"].startswith("6/1/"):
         return False
@@ -541,6 +543,19 @@ def _translations_by_source(rec: dict) -> dict[str, str]:
                 t = (r.get("target") or "").strip()
                 if t and t != r["source"]:
                     trans[src] = t
+    # Version-specific additions use GUID + exact source, never legacy keys.
+    # Older releases continue to use the shared worksheet unchanged.
+    overlay = ROOT / "translation" / "versions" / f"{active_version()}.csv"
+    if overlay.is_file():
+        for row in _read_rows(overlay):
+            if row.get("guid", "").lower() != rec["guid"].lower():
+                continue
+            src = _lf(row["source"])
+            if src in protected and not allow_folder_names and not _main_ui_menu_source(rec, src):
+                continue
+            target = row.get("target", "")
+            if target:
+                trans[src] = target
     return trans
 
 
@@ -564,7 +579,8 @@ def _worksheet_for_version(rec: dict) -> Path | None:
         trans = _translations_by_source(rec)
         # Locale-copy keys (JP/CN blocks) are dropped so `apply` leaves them
         # at stock text -- see NEVER_TRANSLATE.
-        rows = _drop_protected(rec, _read_rows(tmp))
+        exported = _read_rows(tmp)
+        rows = _drop_protected(rec, exported)
         for r in rows:
             new = trans.get(_lf(r["source"]))
             if new is None:
@@ -572,6 +588,40 @@ def _worksheet_for_version(rec: dict) -> Path | None:
             r["target"] = _target_for_source(r["source"], trans)
         rows = _append_block6_tree_rows(rec, rows, trans)
         _apply_worksheet_key_overrides(rec, rows)
+        if active_version() == "5.2.0":
+            # Exact 5.2.0 UI-only exceptions to the material name guard.
+            # Never lift the guard for an entire source term or locale tree.
+            keyed = ROOT / "translation" / "versions" / "5.2.0-keyed-ui.csv"
+            if keyed.is_file():
+                available = {row["key"]: row for row in exported}
+                by_key = {row["key"]: row for row in rows}
+                seen = set()
+                for fix in _read_rows(keyed):
+                    if fix["guid"].lower() != rec["guid"].lower():
+                        continue
+                    key = fix["key"]
+                    row = available.get(key)
+                    if (key in seen or not row or row["source"] != fix["source"]
+                            or not fix["target"] or key.startswith(_protected_prefixes(rec))
+                            or rec.get("short") == "7F9F9530"):
+                        raise ValueError(f"Invalid keyed UI override: {rec['guid']} {key}")
+                    seen.add(key)
+                    if key not in by_key:
+                        by_key[key] = dict(row)
+                        rows.append(by_key[key])
+                    by_key[key]["target"] = fix["target"]
+            # URLs and printf-style parameters are program data, not prose.
+            # Check the final row after legacy key overrides, not only the overlay.
+            markers = re.compile(r"%(?:\d+\$)?[-+#0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(?:hh|ll|[hlLzjtI])?[diuoxXfFeEgGaAcspn%]|\^\d+|\$\$\$|\{\d+\}")
+            for row in rows:
+                source, target = row["source"], row["target"]
+                if re.search(r"https?://", source, re.I):
+                    urls = re.findall(r"https?://[^\s<>]+", source, re.I)
+                    if urls != re.findall(r"https?://[^\s<>]+", target, re.I):
+                        row["target"] = source
+                if markers.findall(source) != markers.findall(row["target"]):
+                    fallback = _target_for_source(source, trans)
+                    row["target"] = (fallback if markers.findall(source) == markers.findall(fallback) else source)
         _write_rows(tmp, ["key", "source", "target"], rows)
         return tmp
     except Exception:

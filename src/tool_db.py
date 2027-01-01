@@ -24,13 +24,14 @@ import csv
 import os
 import shutil
 import sqlite3
+import sys
 from pathlib import Path
 
 from version import ROOT, langs_root
 
 SEED = "install"
 USER = "userdata"
-WORKSHEET = ROOT / "translation" / "tools.csv"
+WORKSHEET = (Path(sys._MEIPASS) if getattr(sys, "frozen", False) else ROOT) / "translation" / "tools.csv"
 
 
 def _backup_root() -> Path:
@@ -66,6 +67,9 @@ def live_roots(resource_dir: Path) -> dict[str, Path]:
 
 
 def bundle_root(language: str) -> Path:
+    if getattr(sys, "frozen", False):
+        from version import active_version
+        return Path(sys._MEIPASS) / "langs" / active_version() / language / "tools"
     return langs_root() / language / "tools"
 
 
